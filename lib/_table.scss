@@ -11,8 +11,8 @@ th {
 tr {
   transition      : background-color 300ms ease 50ms,border-color 300ms ease 50ms;
   &:hover {
-    background-color: lighten($box-background-color,3%);
-    border-color    : darken($border-color,5%);
+    background-color: color.adjust($box-background-color, $lightness: 3%);
+      border-color    : color.adjust($border-color, $lightness: -5%);
     transition      : background-color 300ms ease 50ms,border-color 300ms ease 50ms;
   }
 }

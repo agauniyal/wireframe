@@ -4,5 +4,7 @@ $font-color          : #8A939F;
 $dark-color          : #686F81;
 $white               : #FFF;
 
-$box-border-color    : lighten($border-color, 5%);
-$box-background-color: lighten($border-color,15%);
+@use 'sass:color';
+
+$box-border-color    : color.adjust($border-color, $lightness: 5%);
+$box-background-color: color.adjust($border-color, $lightness: 15%);
