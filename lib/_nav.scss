@@ -9,3 +9,26 @@
   @extend .container;
   min-height: 50px !important;
 }
+
+/* Navigation items inside .nav */
+.nav .padd,
+.nav > span {
+  cursor: pointer;
+  user-select: none;
+  padding: 8px 12px;
+  border-radius: 3px;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+.nav .padd:focus,
+.nav .padd:hover {
+  background-color: rgba($font-color, 0.08);
+  outline: none;
+}
+
+/* Ensure logo stands out and pushes other items to the right */
+.nav .logo {
+  background: transparent;
+  color: $font-color;
+  font-weight: 700;
+}
